@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sum, Average, Largest Number</title>
+</head>
+<body>
+
+  <script>
+    // Ask the user how many numbers
+    var n = parseInt(prompt("Enter the number of integers:"));
+
+    var numbers = [];
+    var sum = 0;
+    var largest;
+
+    // Accept n integers from the user
+    for (var i = 0; i < n; i++) {
+      var num = parseInt(prompt("Enter number (" + (i + 1) + "):"));
+      numbers.push(num);
+      
+      // Add to sum
+      sum += num;
+
+      // Find the largest number
+      if (i === 0) {
+        largest = num; // Initialize largest with first number
+      } else if (num > largest) {
+        largest = num;
+      }
+    }
+
+    // Calculate average
+    var average = sum / n;
+
+    // Display results
+    document.write("Numbers entered: " + numbers.join(", ") + "<br>");
+    document.write("Sum: " + sum + "<br>");
+    document.write("Average: " + average + "<br>");
+    document.write("Largest number: " + largest + "<br>");
+  </script>
+
+</body>
+</html>
